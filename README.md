@@ -1,4 +1,4 @@
-# Kia ora, I’m Josh Davis
+# Hola, I’m Josh Davis
 
 I’m a full-stack web developer based in Hawke’s Bay, New Zealand. At Dev Academy Aotearoa I’ve been building with React, TypeScript, Node.js and SQL. Before software, I spent seven years in hospitality. Working behind a bar and leading shifts taught me to listen first, stay calm under pressure and step in when a teammate needs help.
 
